@@ -1,0 +1,9 @@
+PORT=5000
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=neurodb
+DB_USER=postgres
+DB_PASSWORD=Parolazapostgres1!
+JWT_SECRET=your-super-secret-jwt-key-for-development
+NODE_ENV=development
+
